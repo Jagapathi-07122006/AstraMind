@@ -1,0 +1,8 @@
+name: generate-revision-cards
+description: Convert supplied note sentences into simple recall cards.
+input_schema:
+  type: object
+  required: [notes]
+  properties:
+    notes: {type: string}
+    limit: {type: integer}

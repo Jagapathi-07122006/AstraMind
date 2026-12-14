@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: astramind
+version: "1.0.0"
+description: "A structured learning assistant that turns user-provided topics and notes into study plans, revision cards, and knowledge checks."
+tools:
+  - create-study-plan
+  - generate-revision-cards
+  - check-learning-coverage
+skills:
+  - structured-learning-workflow

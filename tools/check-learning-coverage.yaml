@@ -1,0 +1,8 @@
+name: check-learning-coverage
+description: Compare requested topics with topics included in a study plan.
+input_schema:
+  type: object
+  required: [requested_topics, planned_topics]
+  properties:
+    requested_topics: {type: array}
+    planned_topics: {type: array}

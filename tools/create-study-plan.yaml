@@ -1,0 +1,8 @@
+name: create-study-plan
+description: Divide available study time across supplied topics and create review blocks.
+input_schema:
+  type: object
+  required: [topics, available_minutes]
+  properties:
+    topics: {type: array, items: {type: string}}
+    available_minutes: {type: integer}
